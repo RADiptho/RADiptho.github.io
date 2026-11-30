@@ -249,7 +249,7 @@ Only genuine photographs and documents are used; nothing is generated and there 
 | view | what is shown | file | source |
 |---|---|---|---|
 | Home | portrait, as the hero itself | `assets/portrait-hero.webp` (+ `-2x.webp`, `.png` fallback) | `assets/photo-diptho.jpg`, 520×726 |
-| Publications | the first pages of five articles, laid out like papers on a table | `assets/front-<name>-560.webp` (+ `-560.jpg`), `-full.webp` for the viewer | see "Paper fronts" below |
+| Publications | the first pages of six articles, laid out like papers on a table | `assets/front-<name>-560.webp` (+ `-560.jpg`), `-full.webp` for the viewer | see "Paper fronts" below |
 | CV | graduation photograph, as the stage itself | `assets/cv-graduation-800/1200/1600.webp` (+ `-800.jpg`) | photograph supplied by the owner, 2048×2048 |
 | Service | the certificates themselves | `assets/cert-1.jpg`, `cert-2.jpg`, `cert-6.jpg` | the certificate images of the Service view |
 | Research, Datasets, Contact | a live line drawing | – | no photograph yet (see below) |
@@ -284,17 +284,23 @@ it says that a page opens.
 | `front-tech` | *Technologies* (MDPI), 2026 | page 1 of the published PDF | open access (CC BY), copyright the authors |
 | `front-ijmi` | *International Journal of Medical Informatics* (Elsevier), 224 (2027) 106811 | page 1 of the published PDF | **not open access** (© Elsevier); shown in full at the owner's decision, see below |
 | `front-ndt` | *NDT* (MDPI), 2026 | page 1 of the published PDF | open access (CC BY), copyright the authors |
+| `front-denergy` | *Discover Energy* (Springer Nature), 2026, 6:107 | page 1 of the published PDF | open access (CC BY 4.0), copyright the authors |
 | `front-aia` | *Advances in Agriculture* (Wiley), 2026 | `Wiley_article_first_page_2x.png` in this repository | open access, copyright the authors |
 | `front-dgeo` | *Discover Geoscience* (Springer Nature), 2026 | page 1 of the published PDF | open access (CC BY-NC-ND 4.0), copyright the authors |
 
-In the markup they stand in this order: the first three are the back row, the last two the front
-row. Three files belong to a front: `front-<name>-560.webp` and `-560.jpg` (560×538, on the stage)
-and `front-<name>-full.webp` (1654×1588, fetched only when the front is opened).
+In the markup they stand in this order: the first three are the back row, the last three the front
+row. With six fronts the table is full: `site.css` has places for two to six, so a seventh front
+either takes the place of one of these or needs places for seven added there. A table of six is
+drawn a little smaller on large screens and a little narrower on phones (`.papers[data-n="6"]` in
+`site.css`): its front row is as wide as the table, and this keeps it clear of the title and of the
+edges of the window. Three files belong to a front: `front-<name>-560.webp` and `-560.jpg`
+(560×538, on the stage) and `front-<name>-full.webp` (1654×1588, fetched only when the front is
+opened).
 
 To add a front: render the first page of the PDF (`pdftoppm -r 200 -f 1 -l 1 -png paper.pdf page`),
 crop its upper part to 1654×1588 and save it as `assets/front-<name>-full.webp`, save a copy
 reduced to 560×538 as `-560.webp` and `-560.jpg`, then add one line inside `<ul class="papers">` in
-`index.html` at the place it should take. Raise `data-n` to the new number of fronts (2 to 6:
+`index.html` at the place it should take. Set `data-n` to the number of fronts (2 to 6:
 `site.css` has the places for each number), number `data-lightbox` 0, 1, 2 … in order and correct
 the count in the list's `aria-label`:
 
@@ -335,7 +341,7 @@ or alt text does not suggest that one of them is the site's owner.
   blue-to-mint ramp (`--s1` … `--s5`) is used only for the hero network. Red is reserved for
   form errors. All tokens are at the top of `site.css`.
 - **Stages.** Every view opens on a dark stage with its own picture: the portrait on Home, the
-  first pages of five articles on Publications, the graduation photograph on CV, the certificates on
+  first pages of six articles on Publications, the graduation photograph on CV, the certificates on
   Service, and a line drawing on Research (the hand landmarks of the wheelchair project),
   Datasets and Contact.
   The header is transparent over a stage and turns to paper once the sheet reaches it.
