@@ -141,7 +141,7 @@
   ],
   "publication_count": 14,
   "last_success": "2026-11-10T16:59:19Z",
-  "last_attempt": "2026-12-14T15:42:51Z",
+  "last_attempt": "2026-12-14T23:19:43Z",
   "status": "blocked",
   "error": "HTTP 403: Google Scholar rate-limited or blocked the request",
   "source": "Google Scholar profile, read by scripts/sync_scholar.py on a GitHub Actions schedule; not real-time data",
@@ -426,13 +426,15 @@
       {
         "doi": "10.17632/r32hyd39dj",
         "dois": [
-          "10.17632/r32hyd39dj.1"
+          "10.17632/r32hyd39dj.1",
+          "10.17632/r32hyd39dj.2"
         ],
-        "latest": "10.17632/r32hyd39dj.1",
-        "version": "1",
+        "latest": "10.17632/r32hyd39dj.2",
+        "version": "2",
         "title": "Event Aligned MODIS Dataset for Mangrove Canopy Response to Tropical Cyclones in the Bay of Bengal",
         "creators": [
           "Rakib Ahammed Diptho",
+          "Safiul Haque Chowdhury",
           "Pial Ghosh"
         ],
         "me": 0,
@@ -461,7 +463,7 @@
     "status": "ok",
     "error": null,
     "source": "Crossref (articles, conference papers) and DataCite (datasets): records that carry the author's name, read by scripts/sync_scholar.py",
-    "last_attempt": "2026-12-14T15:42:51Z",
-    "last_success": "2026-12-14T15:42:51Z"
+    "last_attempt": "2026-12-14T23:19:43Z",
+    "last_success": "2026-12-14T23:19:43Z"
   }
 }
