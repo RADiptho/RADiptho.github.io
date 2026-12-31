@@ -160,9 +160,9 @@
   ],
   "publication_count": 17,
   "last_success": "2026-12-31T20:40:13Z",
-  "last_attempt": "2026-12-31T20:40:13Z",
-  "status": "ok",
-  "error": null,
+  "last_attempt": "2026-12-31T22:37:38Z",
+  "status": "blocked",
+  "error": "Google Scholar presented a CAPTCHA / unusual-traffic page",
   "source": "Google Scholar profile, read by scripts/sync_scholar.py on a GitHub Actions schedule; not real-time data",
   "registry": {
     "works": [
@@ -482,8 +482,8 @@
     "status": "ok",
     "error": null,
     "source": "Crossref (articles, conference papers) and DataCite (datasets): records that carry the author's name, read by scripts/sync_scholar.py",
-    "last_attempt": "2026-12-31T20:40:13Z",
-    "last_success": "2026-12-31T20:40:13Z"
+    "last_attempt": "2026-12-31T22:37:38Z",
+    "last_success": "2026-12-31T22:37:38Z"
   },
   "provider": "direct"
 }
