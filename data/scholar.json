@@ -160,9 +160,9 @@
   ],
   "publication_count": 17,
   "last_success": "2027-01-01T01:59:13Z",
-  "last_attempt": "2027-01-01T01:59:13Z",
-  "status": "ok",
-  "error": null,
+  "last_attempt": "2027-01-01T08:26:46Z",
+  "status": "blocked",
+  "error": "HTTP 403: Google Scholar rate-limited or blocked the request",
   "source": "Google Scholar profile, read by scripts/sync_scholar.py on a GitHub Actions schedule; not real-time data",
   "registry": {
     "works": [
@@ -445,7 +445,6 @@
       {
         "doi": "10.17632/r32hyd39dj",
         "dois": [
-          "10.17632/r32hyd39dj.1",
           "10.17632/r32hyd39dj.2"
         ],
         "latest": "10.17632/r32hyd39dj.2",
@@ -463,7 +462,6 @@
       {
         "doi": "10.17632/2yhkdcw64t",
         "dois": [
-          "10.17632/2yhkdcw64t.1",
           "10.17632/2yhkdcw64t.2"
         ],
         "latest": "10.17632/2yhkdcw64t.2",
@@ -482,8 +480,8 @@
     "status": "ok",
     "error": null,
     "source": "Crossref (articles, conference papers) and DataCite (datasets): records that carry the author's name, read by scripts/sync_scholar.py",
-    "last_attempt": "2027-01-01T01:59:13Z",
-    "last_success": "2027-01-01T01:59:13Z"
+    "last_attempt": "2027-01-01T08:26:46Z",
+    "last_success": "2027-01-01T08:26:46Z"
   },
   "provider": "direct"
 }
